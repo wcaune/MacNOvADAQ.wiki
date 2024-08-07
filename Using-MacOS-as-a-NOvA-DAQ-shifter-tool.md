@@ -5,6 +5,8 @@ Welcome to the Mac NOvA DAQ wiki!
 - Check Connected servers. <br>  Click Finder->Settings->General->Connected servers
 
 - Choose a vncviewer. <br> Tiger VNC never works on my mac. <br> Real VNC works with minimal extra actions. <br> Other APP not even Tiger VNC level. 
+
+- Make sure that the system **`Accessibility`** allow the Real VNC to control your computer.
   
 
 
