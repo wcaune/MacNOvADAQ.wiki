@@ -6,7 +6,7 @@ Welcome to the Mac NOvA DAQ wiki!
 
 - Choose a vncviewer. <br> Tiger VNC never works on my mac. <br> Real VNC works with minimal extra actions. <br> Other APP not even Tiger VNC level. 
 
-- Make sure that the system **`Accessibility`** allow the Real VNC to control your computer.
+- Make sure that in the 'System Settings'->'Privacy & Security'-> **`Accessibility`**, you allow the Real VNC to control your computer.
   
 
 
