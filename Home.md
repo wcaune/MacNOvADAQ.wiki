@@ -1,5 +1,11 @@
 Welcome to the Mac user DAQ wiki!
 
+## Mac OS updates
+Remember to update the ssh_config file every time you upgrade your operating system.
+```bash
+sudo vi /etc/ssh/ssh_config
+```
+
 ## Before you tunneling to novadaq-near-gateway-02.fnal.gov
 
 - Check Connected servers. <br>  Click Finder->Settings->General->Connected servers
