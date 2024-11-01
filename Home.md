@@ -41,3 +41,9 @@ Sometimes, there will be some DCMs still in trouble, we should power cycle it by
 
 ## NOvA DocDB
 - 15186: [DAQ Procedures and Flowcharts](https://nova-docdb.fnal.gov/cgi-bin/private/RetrieveFile?docid=15186&filename=ROC-West-Recovery-FloatChart.v2.png&version=2)
+
+## Restart the spill server backbone
+- Check the SNEWS connections to novadaq-near-gateway-01,
+- If there is no SNEWS heartbeats and no long SNEWS trigger,
+- Try to login NearDet-1 on NOvA-CR-05, and restart the spill server backbone on the left menu, then there will be color cycled on the four boxes.
+- Remember to check the log file, to see if it is updating by ls -l.
